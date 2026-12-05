@@ -1,0 +1,38 @@
+name: Import verified NexusAgent release
+on:
+  push:
+    branches: [main]
+    paths: ['NexusAgent_X_v2.1_cloud_publish.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nexusagent-release-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'punith2625158-afk/nexusagent-x' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate release and stage exact files
+        run: python3 tools/import_release.py
+      - name: Run regression tests and CLI smoke tests
+        run: |
+          python3 -m unittest -v
+          python3 nexus.py run --example shortest_path --db ':memory:'
+          python3 nexus.py run --example allocate --db ':memory:'
+      - name: Publish verified source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified NexusAgent X v2.1 cloud release'
+          gh auth setup-git
+          git push origin HEAD:refs/heads/main
+          echo "Imported 97 verified release files after successful tests."
+          echo "Run the Tests workflow manually to validate the full Linux/Windows matrix."
