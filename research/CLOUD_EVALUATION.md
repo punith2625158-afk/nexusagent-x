@@ -21,3 +21,9 @@ NexusAgent is 2.17x slower than LangGraph on this workload. NexusAgent includes 
 [GitHub Actions run 47540345314](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540345314), live-planner job 145736980623, Qwen2.5 1.5B via Ollama. Five known-answer fictional tasks yielded **1/5 exact correct answers**: three structurally invalid proposals rejected, one verified execution with incorrect semantic output, and one correct output. Successful workflow execution does not imply accurate planning.
 
 The follow-up changes the planner's parameter schemas and instructions and uses Qwen2.5 3B. It retests the same development fixtures, so it is not independent held-out evidence or an isolated causal comparison. See the latest evaluation workflow for the subsequent results. No paid inference API is used.
+
+## Live planning: second development run
+
+[Run 47540642220](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540642220), Qwen2.5 3B with explicit parameter schemas: **3/5 correct**, two structural rejections (table inputs and projection), no incorrect verified answers on these five tasks. This is a joint model and prompt/schema change, not a controlled model comparison. All six regression jobs in [run 47540622431](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540622431) passed.
+
+The subsequent repair implementation allows at most one additional proposal using an allowlisted structural error category, never executes invalid plans, and retains human approval. Three new mocked regression cases cover successful repair, retry bounds, and network failure behavior. Its live accuracy and regression results are pending; see the latest workflow. Retrying structural errors cannot establish semantic correctness.
