@@ -114,7 +114,10 @@ class Engine:
         try:
             try: lock.execute('BEGIN IMMEDIATE')
             except sqlite3.OperationalError as e:
-                if getattr(e,'sqlite_errorcode',None) in (sqlite3.SQLITE_BUSY,sqlite3.SQLITE_LOCKED) or 'locked' in str(e).lower():
+                # sqlite_errorcode and named result constants are absent on Python 3.10.
+                code = getattr(e, 'sqlite_errorcode', None)
+                primary = code & 0xff if isinstance(code, int) else None
+                if primary in (getattr(sqlite3, 'SQLITE_BUSY', 5), getattr(sqlite3, 'SQLITE_LOCKED', 6)) or (code is None and 'locked' in str(e).lower()):
                     raise ValueError('Another controller is executing this database; retry later') from e
                 raise
             yield
