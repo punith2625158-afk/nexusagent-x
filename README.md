@@ -23,6 +23,8 @@ Open `http://127.0.0.1:8765/studio`. In GitHub Codespaces, use `python cloud_ser
 
 ## Evidence and limits
 
+[Cloud evaluation report](research/CLOUD_EVALUATION.md) records all six passing regression configurations and the completed LangGraph comparison, including the measured latency disadvantage. Live model evaluation is tracked separately in the [AI and framework workflow](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540345314).
+
 The [release import](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47539296396) passed file integrity checks, regression tests, and CLI smoke tests. The [cross-platform CI matrix](https://github.com/punith2625158-afk/nexusagent-x/actions/workflows/ci.yml) tests Linux and Windows on Python 3.10, 3.12 and 3.14, requiring at least 132 discovered tests. See the current run rather than assuming all platforms pass.
 
 `source-manifest.json` records the original imported cloud release, not the hashes of subsequent development commits. Historical benchmark and test artifacts are retained as evidence for their respective releases.
