@@ -33,3 +33,17 @@ The subsequent repair implementation allows at most one additional proposal usin
 [Run 47540857538](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540857538) returned **4/5 correct** with Qwen2.5 3B and bounded structural repair. One grouping proposal was rejected. All four correct proposals succeeded on the first attempt, so improvement cannot be causally attributed to repair. [Run 47540857513](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540857513) passed all six environments with 135 tests.
 
 A separate frozen suite, `eval_generalization.py`, now evaluates ten previously unused synthetic read-only objectives and two unsupported objectives, measuring exact answers, incorrect verified answers, rejection and errors separately. Reference plans and expected answers are not sent to the model. The planner is unchanged for this evaluation; results are pending. This is new-fixture testing, not an external independent or statistically representative benchmark.
+
+## Final portfolio validation
+
+[Run 47541254689](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47541254689) passed 138 tests on each of six Linux/Windows and Python configurations (828 test executions), plus CLI smoke tests. [Run 47541254700](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47541254700) repeated the 4/5 development score and measured the following new-fixture outcomes with Qwen2.5 3B:
+
+| Outcome | Count |
+|---|---:|
+| Correct supported objective | 8/10 |
+| Rejected supported objective | 1/10 |
+| Verified but semantically wrong supported objective | 1/10 |
+| Unsupported objective rejected | 1/2 |
+| Unsupported objective accepted (not executed) | 1/2 |
+
+The wrongly verified objective was filtered grouping. The accepted unsupported objective requested a median. This demonstrates why operation-level verification does not establish intent correctness. The portfolio release preserves mandatory human review and makes no production autonomy claim. The repeat framework benchmark verified 60/60 per adapter: direct 1.200 ms, LangGraph 1.9375 ms and NexusAgent 4.4105 ms median. These are synthetic tests on hosted hardware; timings vary and feature parity is not established.

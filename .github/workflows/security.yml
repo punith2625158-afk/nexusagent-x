@@ -1,0 +1,31 @@
+name: Static security review
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/security.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bandit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'bandit==1.8.6'
+      - name: Scan tracked Python source (including tests)
+        run: |
+          mkdir -p evidence
+          git ls-files -z '*.py' | xargs -0 python -m bandit -f json -o evidence/bandit.json --exit-zero
+          python -c "import json,collections; r=json.load(open('evidence/bandit.json')); assert not r['errors'],r['errors']; print('Scanned metrics:',r['metrics']['_totals']); print('Findings by severity:',dict(collections.Counter(x['issue_severity'] for x in r['results']))); print('High severity findings:',[(x['filename'],x['line_number'],x['test_id'],x['issue_confidence'],x['issue_text']) for x in r['results'] if x['issue_severity']=='HIGH'])"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: static-security-evidence
+          path: evidence/
+          retention-days: 30

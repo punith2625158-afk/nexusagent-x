@@ -1,16 +1,22 @@
-# Cloud testing: NexusAgent X v2.1
+# Cloud testing
 
-## GitHub Codespaces
-1. Open https://github.com/punith2625158-afk/nexusagent-x after the source is uploaded.
-2. Select Code > Codespaces > Create codespace on main. Choose the smallest suitable machine.
-3. Run `python -m unittest -v`. The cloud-compatible source passed 132 tests on the local Linux build machine; the hosted matrix must be checked separately.
-4. Run `python cloud_serve.py`. Under Ports, ensure 8765 is **Private**. Open its forwarded address and append `/studio`.
-5. Stop the process with Ctrl+C and stop the Codespace when finished. Cloud credits/storage are account-dependent.
+The project is already published. No source upload is needed.
 
-The new mode accepts only the exact HTTPS Codespaces origin and approved host names; the server remains loopback-only. Do not mark the port public or import sensitive data. This is not production authentication. Simulated forwarding tests passed; an actual Codespaces proxy has not been exercised.
+## Automated tests
 
-## GitHub Actions
-The CI workflow runs Python 3.10, 3.12 and 3.14 on Ubuntu and Windows; inspect the Actions tab for actual outcomes. No live model or networked cloud worker tests are included. To test live Ollama, install it separately, start its loopback service and use an installed model with `python eval_planner.py --model qwen2.5:3b`.
+[Latest completed regression matrix](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47541254689): 138 tests on six combinations of Ubuntu/Windows and Python 3.10/3.12/3.14. [Live AI and framework evaluation](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47541254700): completed on GitHub-hosted runners. See [measured evidence](research/CLOUD_EVALUATION.md).
 
-## Upload from Windows
-Extract the release archive, open PowerShell in its inner folder, and run `powershell -NoProfile -ExecutionPolicy Bypass -File .\Publish-NexusAgent.ps1`. This uses existing Git authentication (sign in through Git Credential Manager if prompted), clones the public repository into a fresh temporary folder, verifies the archive manifest, commits the source, pushes without force and compares the remote branch SHA. It does not handle or store your GitHub password or token. If Git asks for an author identity, configure your own name and email first. The script has not been executed on Windows in this environment.
+## Private interactive Codespaces
+
+Open [Create codespace](https://github.com/codespaces/new?repo=punith2625158-afk/nexusagent-x), select the smallest suitable machine, then execute:
+
+```bash
+python -m unittest -v
+python cloud_serve.py
+```
+
+Keep forwarded port 8765 **Private** and append /studio to the forwarded URL. Stop the process and the Codespace when finished. Cloud credits and storage depend on your account. No production authentication is provided. Actual Codespaces browser forwarding remains unverified; simulated forwarding tests passed. Do not use sensitive data.
+
+## Local and cloud AI
+
+The deterministic core requires no API keys. Install Ollama separately to run local model evaluations with qwen2.5:3b. The existing GitHub Actions workflow reproduces the live evaluation on synthetic datasets. No paid inference API is used.
