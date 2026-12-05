@@ -23,6 +23,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Run regression suite (reject empty or incomplete discovery)
-        run: python -c "import unittest; s=unittest.defaultTestLoader.discover('.'); n=s.countTestCases(); print('Discovered', n, 'tests', flush=True); assert n >= 132, 'Incomplete test discovery'; raise SystemExit(not unittest.TextTestRunner(verbosity=2).run(s).wasSuccessful())"
+        run: python -c "import unittest; s=unittest.defaultTestLoader.discover('.'); n=s.countTestCases(); print('Discovered', n, 'tests', flush=True); assert n >= 135, 'Incomplete test discovery'; raise SystemExit(not unittest.TextTestRunner(verbosity=2).run(s).wasSuccessful())"
       - run: python nexus.py run --example shortest_path --db ':memory:'
       - run: python nexus.py run --example allocate --db ':memory:'

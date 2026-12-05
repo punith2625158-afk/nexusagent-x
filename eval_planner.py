@@ -18,7 +18,7 @@ def evaluate(model,transport=None):
         start=time.perf_counter();record={'objective':objective}
         try:
             p=propose(objective,EXAMPLE_DATA,model,transport=transport)
-            r=execute(p['plan'],EXAMPLE_DATA,p['approval']);record.update(plan=p['plan'],execution=r['status'],correct=r['status']=='verified' and encode(r['output'])==encode(expected),output=r['output'])
+            r=execute(p['plan'],EXAMPLE_DATA,p['approval']);record.update(attempts=p.get('attempts',1),plan=p['plan'],execution=r['status'],correct=r['status']=='verified' and encode(r['output'])==encode(expected),output=r['output'])
         except (ValueError,OSError,KeyError,TypeError) as e:record.update(correct=False,error=str(e))
         record['elapsed_ms']=round((time.perf_counter()-start)*1000,3);records.append(record)
     return {'model':model,'cases':len(records),'correct':sum(r['correct'] for r in records),'scope':'Five known-answer tasks on fixed fictional data. Not a general intelligence benchmark. Automated execution limited to this read-only fixture.','records':records}

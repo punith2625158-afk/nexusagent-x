@@ -2,7 +2,7 @@ name: AI and framework evaluation
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/evaluation.yml']
+    paths: ['.github/workflows/evaluation.yml', 'composer.py', 'eval_planner.py']
   workflow_dispatch:
 permissions:
   contents: read
