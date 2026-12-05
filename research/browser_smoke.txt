@@ -1,0 +1,1 @@
+HTTP integration: PASS. JavaScript syntax: PASS. Chromium navigation: BLOCKED_BY_ADMINISTRATOR; browser click-through and responsive layout not verified.

@@ -1,0 +1,178 @@
+{
+  "outer_reserved_cost": 10000,
+  "result": {
+    "status": "verified",
+    "cost": 10000,
+    "outputs": {
+      "vase_aggregate": {
+        "attempts": 19,
+        "cost": 381,
+        "events": [
+          {
+            "depth": 0,
+            "event": "rejected",
+            "hi": 16,
+            "lo": 0,
+            "reason": "capacity"
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 8,
+            "lo": 0
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 16,
+            "lo": 8
+          },
+          {
+            "depth": 0,
+            "event": "merged",
+            "hi": 16,
+            "lo": 0
+          },
+          {
+            "depth": 0,
+            "event": "rejected",
+            "hi": 32,
+            "lo": 16,
+            "reason": "capacity"
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 24,
+            "lo": 16
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 32,
+            "lo": 24
+          },
+          {
+            "depth": 0,
+            "event": "merged",
+            "hi": 32,
+            "lo": 16
+          },
+          {
+            "depth": 0,
+            "event": "rejected",
+            "hi": 48,
+            "lo": 32,
+            "reason": "capacity"
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 40,
+            "lo": 32
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 48,
+            "lo": 40
+          },
+          {
+            "depth": 0,
+            "event": "merged",
+            "hi": 48,
+            "lo": 32
+          },
+          {
+            "depth": 0,
+            "event": "rejected",
+            "hi": 64,
+            "lo": 48,
+            "reason": "capacity"
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 56,
+            "lo": 48
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 64,
+            "lo": 56
+          },
+          {
+            "depth": 0,
+            "event": "merged",
+            "hi": 64,
+            "lo": 48
+          },
+          {
+            "depth": 0,
+            "event": "rejected",
+            "hi": 80,
+            "lo": 64,
+            "reason": "capacity"
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 72,
+            "lo": 64
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 80,
+            "lo": 72
+          },
+          {
+            "depth": 0,
+            "event": "merged",
+            "hi": 80,
+            "lo": 64
+          },
+          {
+            "depth": 0,
+            "event": "rejected",
+            "hi": 96,
+            "lo": 80,
+            "reason": "capacity"
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 88,
+            "lo": 80
+          },
+          {
+            "depth": 1,
+            "event": "verified",
+            "hi": 96,
+            "lo": 88
+          },
+          {
+            "depth": 0,
+            "event": "merged",
+            "hi": 96,
+            "lo": 80
+          },
+          {
+            "depth": 0,
+            "event": "verified",
+            "hi": 100,
+            "lo": 96
+          }
+        ],
+        "failures": 6,
+        "repairs": 6,
+        "result": 950,
+        "status": "verified"
+      }
+    },
+    "completed": 1,
+    "total": 1
+  },
+  "ledger_valid": true
+}

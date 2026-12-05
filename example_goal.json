@@ -1,0 +1,1 @@
+{"kind":"reconcile_invoices","rows":[{"id":"INV-1","vendor":"Acme","cents":12500},{"id":"INV-2","vendor":"Beta","cents":9900},{"id":"INV-1","vendor":"Acme","cents":12500}]}

@@ -1,18 +1,82 @@
-# NexusAgent X
+# NexusAgent X v2.1 | Cloud test release
 
-Verification-first autonomous workflow execution engine (v2.1).
+[Cloud setup and testing](CLOUD_TESTING.md) | [Public browser demo](https://nexusagent-x-demo.vercel.app) | [Security patches](RELEASE_V21.md)
 
-**Bootstrap status:** the complete application source has not yet been imported.
+The cloud-compatible release includes two additional forwarding regression tests (132 total passed locally). Actual GitHub Actions and Codespaces execution remain to be verified. Keep the workbench private.
 
-## Import the verified cloud release
+# NexusAgent X v2.1 | Cloud test release
 
-1. Upload the original `NexusAgent_X_v2.1_cloud_publish.zip` to the [repository root](https://github.com/punith2625158-afk/nexusagent-x/upload/main) and commit to main. Do not extract or rename the file.
-2. The [Import verified NexusAgent release workflow](https://github.com/punith2625158-afk/nexusagent-x/actions/workflows/import-release.yml) verifies the pinned archive SHA-256 and per-file manifest, runs the regression suite and smoke tests, then commits the application files. It refuses to overwrite an existing source tree.
-3. After successful import, manually run the Tests workflow on main to check the Linux/Windows matrix (a GitHub Actions bot push does not automatically trigger another workflow).
-4. Open a private Codespace and run `python -m unittest -v` and `python cloud_serve.py`. Keep port 8765 private.
+[Cloud setup and testing](CLOUD_TESTING.md) | [Public browser demo](https://nexusagent-x-demo.vercel.app) | [Security patches](RELEASE_V21.md)
 
-The import script was validated locally against the original 97-file release; 132 tests and both CLI smoke tests passed. Hosted execution is pending.
+The cloud-compatible release includes two additional forwarding regression tests (132 total passed locally). Actual GitHub Actions and Codespaces execution remain to be verified. Keep the workbench private.
 
-Public browser-only demonstration: https://nexusagent-x-demo.vercel.app
+# v2.1 hardening update
 
-This is a research and portfolio prototype, not a production-grade service or a demonstrated replacement for commercial AI models.
+See [RELEASE_V21.md](RELEASE_V21.md) for audited defects, patches, testing evidence and remaining limitations. Run `py -m unittest -v` and start the local studio with `py nexus.py serve`.
+
+# NexusAgent X 2.0
+
+**New: [Workflow Studio and verified composition release guide](RELEASE_V20.md).**
+
+Run `py nexus.py serve` and open `http://127.0.0.1:8765/studio`. Or run `py composer.py demo`. Core is dependency-free; live model and optional integrations require local setup.
+
+---
+
+## Historical v1.2 documentation
+
+# NexusAgent X v1.1
+
+**New release:** See [RELEASE_V11.md](RELEASE_V11.md) for authenticated worker setup, natural-language goal proposals, testing, and limitations. The original v1.0 documentation follows for historical context.
+
+# NexusAgent X v1.0
+
+Verification-first local autonomous execution research workbench. Python 3.10+; standard library only for the core. Tested here with Python 3.13.5 on Linux. Windows CI is configured but has not been run remotely.
+
+## Quick start (Windows PowerShell)
+
+Extract this folder to D:\NexusAgentX (or another location), open it in VS Code, and run from the directory containing `nexus.py`:
+
+```powershell
+py -m unittest -v
+py nexus.py serve
+```
+
+Open http://127.0.0.1:8765 in a browser. Choose a template, modify JSON if needed, and click Execute workflow. The page shows actual outputs, ledger integrity, cost reservations and execution events. To resume a paused/budget-limited run, retain the same goal and run ID and raise the budget. To start a new run, clear the run ID. Stop the server with Ctrl+C. Use one controller at a time per database.
+
+CLI examples:
+
+```powershell
+py nexus.py run --example aggregate
+py nexus.py run --example shortest_path
+py nexus.py run --example allocate
+py nexus.py run --example reconcile_invoices
+py final_benchmark.py
+```
+
+Optional local model classification (Ollama installed separately, models already pulled):
+
+```powershell
+py nexus.py propose "Find the shortest path in my network" --models qwen2.5:3b
+```
+
+Multiple model names can be supplied. Only a supported goal label is accepted, and a strict majority is required. Classification is separate from execution: the user chooses and supplies the typed goal. The classifier is mock-tested, not tested against an actual installed model. No API key is needed for deterministic workflows. No model is downloaded automatically. On low-RAM computers, run the core without models.
+
+## Architecture
+
+`nexus.py` is the CLI and bounded goal compiler. `webapp.py` serves the local workbench on loopback. `engine.py` is the persistent concurrent DAG kernel, with fixed, global, contextual and discounted routing. It reserves declared cost before execution, checks dependencies and commits verified outputs and a hash-linked ledger. `repair_workflow.py` and `workers.py` implement registered subprocess aggregation with timeout, fault injection and graph repair. `symbolic.py` implements directed nonnegative shortest paths and bounded 0/1 knapsack. Shortest path checking verifies a witness path and edge inequalities (or closure of reachable labels for unreachability); knapsack checking compares a feasible witness with independent exhaustive enumeration, capped at 16 items. `workflows.py` implements invoice reconciliation. `vase.py` and `continual.py` retain prior experimental strategy synthesis and aggregation-specific bandit studies. The integrated discounted router in v1 uses a separate bounded, recency-weighted estimate over committed kernel attempts; it is not the same bandit as v0.5. `final_benchmark.py` runs the actual kernel across four generated domains.
+
+## Research evidence
+
+`test_results_v1.txt`: 67 passed. `research/benchmark_v1.json`: 16 seeded cases per policy, 48 total, all verified; declared costs 87 per policy; no demonstrated adaptive advantage in this sample. Real subprocess workers ran aggregation; inputs are synthetic. Median wall-clock timings are local only. A larger benchmark was attempted but did not finish within the execution limit. Previous research artifacts are retained under `research/` with the archived release notes `V02.md` through `V05.md`; their costs and workloads differ and should not be combined as if directly comparable. Historical claims about a policy are limited to the specified experiment. All declared cost units are manually assigned, not measured API bills or CPU cost.
+
+## Boundaries
+
+This is a finished portfolio MVP, not AGI, a production service, or evidence of superiority to commercial AI models. No external AI benchmarks, live model tests, distributed execution, untrusted-code sandbox, remote deployment, or research novelty validation were completed. Strategy synthesis is finite and domain-specific; runtime repair uses registered templates. Model voting only classifies intent, not general-purpose reasoning. The integrated learner is heuristic and may fail to generalize. Verification can be computationally expensive. The ledger is hash-linked for integrity checks, not immutable or externally anchored; a privileged attacker could rewrite it. Subprocess containment is not a security sandbox. All registered functions must be trusted and idempotent. The browser service is intended only for single-user loopback, has no production authentication, and must not be exposed publicly. Local database contains workflow inputs and results. Do not use sensitive real invoices without appropriate protections.
+
+## Interview topics
+
+DAG scheduling, concurrent task execution, SQLite checkpoint transactions, contextual learning, independent proof checking, fault injection, resource limits, reproducible benchmarking and the tradeoff between correctness and verification overhead. Understand the code before claiming authorship or research achievements. This paragraph describes the historical v1.0 release, before publication.
+
+## v1.2 update
+
+See [RELEASE_V12.md](RELEASE_V12.md) for the new invoice/payment CSV workflow, local AI report planning, benchmark adapter, security notes and public browser demo.

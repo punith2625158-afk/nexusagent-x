@@ -1,0 +1,2 @@
+HTTP smoke test: GET workbench, GET examples, POST verified shortest path: PASS
+Browser rendering not visually tested.

@@ -1,0 +1,229 @@
+{
+  "run_id": "6055407a633942c9b74c13c285cd5a65",
+  "kind": "aggregate",
+  "result": {
+    "status": "verified",
+    "cost": 8,
+    "outputs": {
+      "aggregate": 820,
+      "chunk_0": 136,
+      "chunk_1": 392,
+      "chunk_2": 292,
+      "load": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "report": {
+        "total": 820
+      }
+    },
+    "completed": 6,
+    "total": 6
+  },
+  "audit": [
+    {
+      "event": "run_created",
+      "manifest": "d72bea8b785e0ef54d5e7de4d98f99db3b04904aa7dde78095cbd37e20d2c9a3"
+    },
+    {
+      "attempt": 1,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.75,
+      "strategy": "load",
+      "task": "load"
+    },
+    {
+      "attempt": 1,
+      "elapsed_ms": 0.045,
+      "event": "verified",
+      "output_hash": "c0965eb00233f658aff56f7396cd4a7f72fc111b8c91b9adeff73d0690b12498",
+      "strategy": "load",
+      "task": "load"
+    },
+    {
+      "attempt": 2,
+      "cost": 2,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.375,
+      "strategy": "primary",
+      "task": "aggregate"
+    },
+    {
+      "attempt": 2,
+      "elapsed_ms": 721.592,
+      "event": "error",
+      "strategy": "primary",
+      "task": "aggregate"
+    },
+    {
+      "event": "graph_repair",
+      "inserted": [
+        "chunk_0",
+        "chunk_1",
+        "chunk_2"
+      ],
+      "task": "aggregate"
+    },
+    {
+      "attempt": 3,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.75,
+      "strategy": "bounded",
+      "task": "chunk_0"
+    },
+    {
+      "attempt": 4,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.75,
+      "strategy": "bounded",
+      "task": "chunk_1"
+    },
+    {
+      "attempt": 5,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.75,
+      "strategy": "bounded",
+      "task": "chunk_2"
+    },
+    {
+      "attempt": 3,
+      "elapsed_ms": 878.347,
+      "event": "verified",
+      "output_hash": "36ebe205bcdfc499a25e6923f4450fa8d48196ceb4fa0ce077d9d8ec4a36926d",
+      "strategy": "bounded",
+      "task": "chunk_0"
+    },
+    {
+      "attempt": 4,
+      "elapsed_ms": 882.295,
+      "event": "verified",
+      "output_hash": "6ea2fdb3399f4d2e806beb01e9a3371bd622bed6a409acf3151818d738c370ec",
+      "strategy": "bounded",
+      "task": "chunk_1"
+    },
+    {
+      "attempt": 5,
+      "elapsed_ms": 889.967,
+      "event": "verified",
+      "output_hash": "6db6eb4af1e18ab81d3878e44672185d60ca8c988c9e2f7783de220735534c33",
+      "strategy": "bounded",
+      "task": "chunk_2"
+    },
+    {
+      "attempt": 6,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.75,
+      "strategy": "merge",
+      "task": "aggregate"
+    },
+    {
+      "attempt": 6,
+      "elapsed_ms": 0.073,
+      "event": "verified",
+      "output_hash": "edbad80a93adb5830afc3fccfe0e7c27a81359b59bb2a8c277f95d4adec7c389",
+      "strategy": "merge",
+      "task": "aggregate"
+    },
+    {
+      "attempt": 7,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.75,
+      "strategy": "report",
+      "task": "report"
+    },
+    {
+      "attempt": 7,
+      "elapsed_ms": 0.038,
+      "event": "verified",
+      "output_hash": "a804900ce1d9ad76c519a71a4cc25b486ff5da067f80150e061466a599ffe2d9",
+      "strategy": "report",
+      "task": "report"
+    }
+  ],
+  "ledger_valid": true,
+  "elapsed_ms": 1634.83,
+  "worker_events": [
+    {
+      "endpoint": "http://127.0.0.1:44019",
+      "operation": "bounded_sum",
+      "state": "worker_error",
+      "elapsed_ms": 721.54
+    },
+    {
+      "endpoint": "http://127.0.0.1:44531",
+      "operation": "bounded_sum",
+      "state": "returned",
+      "elapsed_ms": 878.16
+    },
+    {
+      "endpoint": "http://127.0.0.1:44019",
+      "operation": "bounded_sum",
+      "state": "returned",
+      "elapsed_ms": 882.22
+    },
+    {
+      "endpoint": "http://127.0.0.1:44531",
+      "operation": "bounded_sum",
+      "state": "returned",
+      "elapsed_ms": 889.84
+    }
+  ]
+}

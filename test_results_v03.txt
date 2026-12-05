@@ -1,0 +1,33 @@
+test_approval (test_engine.Tests.test_approval) ... ok
+test_benchmark (test_engine.Tests.test_benchmark) ... ok
+test_budget_parallel (test_engine.Tests.test_budget_parallel) ... ok
+test_checkpoint_tamper (test_engine.Tests.test_checkpoint_tamper) ... ok
+test_conflicting_invoice (test_engine.Tests.test_conflicting_invoice) ... ok
+test_context_learning (test_engine.Tests.test_context_learning) ... ok
+test_crash_recovery (test_engine.Tests.test_crash_recovery) ... ok
+test_cycle (test_engine.Tests.test_cycle) ... ok
+test_dependency (test_engine.Tests.test_dependency) ... ok
+test_error (test_engine.Tests.test_error) ... ok
+test_invalid_json (test_engine.Tests.test_invalid_json) ... ok
+test_invoice (test_engine.Tests.test_invoice) ... ok
+test_ledger_tamper (test_engine.Tests.test_ledger_tamper) ... ok
+test_manifest (test_engine.Tests.test_manifest) ... ok
+test_model_adapter (test_engine.Tests.test_model_adapter) ... ok
+test_parallel (test_engine.Tests.test_parallel) ... ok
+test_recovery (test_engine.Tests.test_recovery) ... ok
+test_resume (test_engine.Tests.test_resume) ... ok
+test_bad_repair (test_v03.RepairTests.test_bad_repair) ... ok
+test_corruption (test_v03.RepairTests.test_corruption) ... ok
+test_dynamic_repair (test_v03.RepairTests.test_dynamic_repair) ... ok
+test_no_need_for_repair (test_v03.RepairTests.test_no_need_for_repair) ... ok
+test_no_repair_on_budget (test_v03.RepairTests.test_no_repair_on_budget) ... ok
+test_original_acceptance_preserved (test_v03.RepairTests.test_original_acceptance_preserved) ... ok
+test_repair_checkpoint (test_v03.RepairTests.test_repair_checkpoint) ... ok
+test_timeout (test_v03.RepairTests.test_timeout) ... ok
+test_unknown_tool (test_v03.RepairTests.test_unknown_tool) ... ok
+test_worker_crash (test_v03.RepairTests.test_worker_crash) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 17.619s
+
+OK

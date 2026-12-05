@@ -1,0 +1,160 @@
+{
+  "run_id": "cfbc5de8b7da440688a8c6eae1e87d0c",
+  "kind": "cash_audit",
+  "result": {
+    "status": "verified",
+    "cost": 3,
+    "outputs": {
+      "cash_input": {
+        "invoices": [
+          {
+            "cents": 500,
+            "id": "I1",
+            "vendor": "North"
+          },
+          {
+            "cents": 800,
+            "id": "I2",
+            "vendor": "West"
+          },
+          {
+            "cents": 400,
+            "id": "I3",
+            "vendor": "East"
+          },
+          {
+            "cents": 200,
+            "id": "I4",
+            "vendor": "South"
+          }
+        ],
+        "kind": "cash_audit",
+        "payments": [
+          {
+            "cents": 500,
+            "id": "P1",
+            "invoice_id": "I1"
+          },
+          {
+            "cents": 300,
+            "id": "P2",
+            "invoice_id": "I2"
+          },
+          {
+            "cents": 250,
+            "id": "P3",
+            "invoice_id": "I4"
+          },
+          {
+            "cents": 100,
+            "id": "P4",
+            "invoice_id": "MISSING"
+          }
+        ],
+        "view": "all"
+      },
+      "report": {
+        "counts": {
+          "matched": 1,
+          "orphan": 1,
+          "overpaid": 1,
+          "partial": 1,
+          "unpaid": 1
+        },
+        "invoice_rows": [
+          {
+            "expected_cents": 500,
+            "id": "I1",
+            "paid_cents": 500,
+            "status": "matched",
+            "vendor": "North"
+          },
+          {
+            "expected_cents": 800,
+            "id": "I2",
+            "paid_cents": 300,
+            "status": "partial",
+            "vendor": "West"
+          },
+          {
+            "expected_cents": 400,
+            "id": "I3",
+            "paid_cents": 0,
+            "status": "unpaid",
+            "vendor": "East"
+          },
+          {
+            "expected_cents": 200,
+            "id": "I4",
+            "paid_cents": 250,
+            "status": "overpaid",
+            "vendor": "South"
+          }
+        ],
+        "orphan_payments": [
+          {
+            "cents": 100,
+            "id": "P4",
+            "invoice_id": "MISSING"
+          }
+        ],
+        "totals": {
+          "applied_cents": 1050,
+          "invoiced_cents": 1900,
+          "orphan_cents": 100,
+          "outstanding_cents": 900,
+          "overpaid_cents": 50,
+          "payment_cents": 1150
+        },
+        "view": "all"
+      }
+    },
+    "completed": 2,
+    "total": 2
+  },
+  "audit": [
+    {
+      "event": "run_created",
+      "manifest": "c2288c62adea4ed506ea1ad95572b71c3f748c1e1f12ff473cbfb24987006493"
+    },
+    {
+      "attempt": 1,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.75,
+      "strategy": "validate",
+      "task": "cash_input"
+    },
+    {
+      "attempt": 1,
+      "elapsed_ms": 0.061,
+      "event": "verified",
+      "output_hash": "a7ce7a9e3557b68440168ff649ac8aa6d9b68cb2af666905954107a14008685e",
+      "strategy": "validate",
+      "task": "cash_input"
+    },
+    {
+      "attempt": 2,
+      "cost": 2,
+      "event": "reserved",
+      "policy": "discounted",
+      "probability": 0.5,
+      "routing_score": 0.375,
+      "strategy": "indexed",
+      "task": "report"
+    },
+    {
+      "attempt": 2,
+      "elapsed_ms": 0.126,
+      "event": "verified",
+      "output_hash": "216f69e75d3d301ec6f38bfbce6d0b7f91d1e0a2f632803f0d99e27aed79eaef",
+      "strategy": "indexed",
+      "task": "report"
+    }
+  ],
+  "ledger_valid": true,
+  "elapsed_ms": 1.92,
+  "worker_events": []
+}

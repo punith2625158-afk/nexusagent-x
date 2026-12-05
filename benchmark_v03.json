@@ -1,0 +1,30 @@
+{
+  "seed": 2026,
+  "execution": "in-process trusted operations; capacity and corruption faults; declared cost units",
+  "policies": {
+    "fixed": {
+      "cases": 120,
+      "verified": 11,
+      "cost_units": 371,
+      "failed_attempts": 109,
+      "graph_repairs": 0,
+      "elapsed_seconds": 0.2
+    },
+    "fallback": {
+      "cases": 120,
+      "verified": 120,
+      "cost_units": 1461,
+      "failed_attempts": 109,
+      "graph_repairs": 0,
+      "elapsed_seconds": 0.276
+    },
+    "repair": {
+      "cases": 120,
+      "verified": 120,
+      "cost_units": 887,
+      "failed_attempts": 109,
+      "graph_repairs": 109,
+      "elapsed_seconds": 0.352
+    }
+  }
+}

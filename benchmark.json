@@ -1,0 +1,53 @@
+{
+  "fixed": {
+    "workflows": 200,
+    "verified": 200,
+    "cost_units": 1288,
+    "failed_attempts": 96,
+    "elapsed_seconds": 0.51,
+    "contexts": {
+      "clean": {
+        "runs": 104,
+        "cost": 520
+      },
+      "duplicates": {
+        "runs": 96,
+        "cost": 768
+      }
+    }
+  },
+  "global": {
+    "workflows": 200,
+    "verified": 200,
+    "cost_units": 1288,
+    "failed_attempts": 96,
+    "elapsed_seconds": 0.504,
+    "contexts": {
+      "clean": {
+        "runs": 104,
+        "cost": 520
+      },
+      "duplicates": {
+        "runs": 96,
+        "cost": 768
+      }
+    }
+  },
+  "contextual": {
+    "workflows": 200,
+    "verified": 200,
+    "cost_units": 1192,
+    "failed_attempts": 0,
+    "elapsed_seconds": 0.446,
+    "contexts": {
+      "clean": {
+        "runs": 104,
+        "cost": 520
+      },
+      "duplicates": {
+        "runs": 96,
+        "cost": 672
+      }
+    }
+  }
+}

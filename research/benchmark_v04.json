@@ -1,0 +1,135 @@
+{
+  "seeds": {
+    "train": 101,
+    "validation": 202,
+    "holdout": 303,
+    "shifted": 404
+  },
+  "partitions": {
+    "train": "f4c9e86c1d48404ea3cde76bcd229f64958a3b8ab82888fcfd2ce2e6bff0003a",
+    "validation": "cf6939e83ca4d388efc07885a796e77e87fd05266504377733c0302234da9bf8",
+    "holdout": "342db5d5792965dc158ea18610372c4e198b8583d86b33279c9cb8c35dd21fcd",
+    "shifted": "e7940132220663f879bbb6ad24a36b03a90ecc923d78ec48596f853e513a4a71"
+  },
+  "candidates": 27,
+  "gate": {
+    "promoted": true,
+    "lower_95_mean_cost_savings": 53.283,
+    "incumbent": {
+      "cases": 180,
+      "verified": 180,
+      "cost_units": 63190,
+      "failed_attempts": 356,
+      "repairs": 356
+    },
+    "candidate": {
+      "cases": 180,
+      "verified": 180,
+      "cost_units": 52278,
+      "failed_attempts": 359,
+      "repairs": 359
+    }
+  },
+  "policies": {
+    "fixed_8": {
+      "default": {
+        "chunk": 8,
+        "split": 2
+      }
+    },
+    "large_chunk_split": {
+      "default": {
+        "chunk": 96,
+        "split": 2
+      }
+    },
+    "global_tuned": {
+      "default": {
+        "chunk": 8,
+        "split": 2
+      }
+    },
+    "contextual_promoted": {
+      "default": {
+        "chunk": 8,
+        "split": 2
+      },
+      "edge": {
+        "chunk": 8,
+        "split": 2
+      },
+      "large": {
+        "chunk": 32,
+        "split": 2
+      },
+      "standard": {
+        "chunk": 16,
+        "split": 2
+      }
+    }
+  },
+  "results": {
+    "holdout": {
+      "fixed_8": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 98573,
+        "failed_attempts": 585,
+        "repairs": 585
+      },
+      "large_chunk_split": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 187471,
+        "failed_attempts": 2791,
+        "repairs": 2791
+      },
+      "global_tuned": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 98573,
+        "failed_attempts": 585,
+        "repairs": 585
+      },
+      "contextual_promoted": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 82772,
+        "failed_attempts": 618,
+        "repairs": 618
+      },
+      "paired_lower_vs_global": 46.093
+    },
+    "shifted": {
+      "fixed_8": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 131066,
+        "failed_attempts": 1848,
+        "repairs": 1848
+      },
+      "large_chunk_split": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 264078,
+        "failed_attempts": 5201,
+        "repairs": 5201
+      },
+      "global_tuned": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 131066,
+        "failed_attempts": 1848,
+        "repairs": 1848
+      },
+      "contextual_promoted": {
+        "cases": 300,
+        "verified": 300,
+        "cost_units": 138439,
+        "failed_attempts": 2447,
+        "repairs": 2447
+      },
+      "paired_lower_vs_global": -36.103
+    }
+  }
+}

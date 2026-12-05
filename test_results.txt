@@ -1,0 +1,23 @@
+test_approval (test_engine.Tests.test_approval) ... ok
+test_benchmark (test_engine.Tests.test_benchmark) ... ok
+test_budget_parallel (test_engine.Tests.test_budget_parallel) ... ok
+test_checkpoint_tamper (test_engine.Tests.test_checkpoint_tamper) ... ok
+test_conflicting_invoice (test_engine.Tests.test_conflicting_invoice) ... ok
+test_context_learning (test_engine.Tests.test_context_learning) ... ok
+test_crash_recovery (test_engine.Tests.test_crash_recovery) ... ok
+test_cycle (test_engine.Tests.test_cycle) ... ok
+test_dependency (test_engine.Tests.test_dependency) ... ok
+test_error (test_engine.Tests.test_error) ... ok
+test_invalid_json (test_engine.Tests.test_invalid_json) ... ok
+test_invoice (test_engine.Tests.test_invoice) ... ok
+test_ledger_tamper (test_engine.Tests.test_ledger_tamper) ... ok
+test_manifest (test_engine.Tests.test_manifest) ... ok
+test_model_adapter (test_engine.Tests.test_model_adapter) ... ok
+test_parallel (test_engine.Tests.test_parallel) ... ok
+test_recovery (test_engine.Tests.test_recovery) ... ok
+test_resume (test_engine.Tests.test_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.434s
+
+OK

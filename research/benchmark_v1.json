@@ -1,0 +1,474 @@
+{
+  "seed": 91421,
+  "cases_per_policy": 16,
+  "policies": {
+    "fixed": {
+      "cases": 16,
+      "verified": 16,
+      "declared_cost": 87,
+      "failures": 6,
+      "repairs": 4,
+      "median_elapsed_ms": 9.15,
+      "valid_ledgers": 16
+    },
+    "contextual": {
+      "cases": 16,
+      "verified": 16,
+      "declared_cost": 87,
+      "failures": 6,
+      "repairs": 4,
+      "median_elapsed_ms": 9.79,
+      "valid_ledgers": 16
+    },
+    "discounted": {
+      "cases": 16,
+      "verified": 16,
+      "declared_cost": 87,
+      "failures": 6,
+      "repairs": 4,
+      "median_elapsed_ms": 10.22,
+      "valid_ledgers": 16
+    }
+  },
+  "details": {
+    "fixed": [
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 5,
+        "elapsed_ms": 21.21,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1839.64,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.92,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.74,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 11.06,
+        "failures": 1,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 1869.66,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.97,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.49,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 5,
+        "elapsed_ms": 10.32,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 2096.1,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.98,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.56,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 15.44,
+        "failures": 1,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1820.5,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.55,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.55,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      }
+    ],
+    "contextual": [
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 5,
+        "elapsed_ms": 13.87,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1575.77,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.05,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.19,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 11.59,
+        "failures": 1,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 2787.13,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 8.5,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.47,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 5,
+        "elapsed_ms": 20.73,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1950.81,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.44,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 5.87,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 11.07,
+        "failures": 1,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1614.55,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.59,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.36,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      }
+    ],
+    "discounted": [
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 5,
+        "elapsed_ms": 16.0,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1943.29,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.55,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.43,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 15.97,
+        "failures": 1,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 2008.43,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 8.66,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.49,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 5,
+        "elapsed_ms": 11.79,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1634.13,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.26,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.1,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "reconcile_invoices",
+        "verified": true,
+        "cost": 8,
+        "elapsed_ms": 11.96,
+        "failures": 1,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "aggregate",
+        "verified": true,
+        "cost": 7,
+        "elapsed_ms": 1548.21,
+        "failures": 1,
+        "repairs": 1,
+        "ledger_valid": true
+      },
+      {
+        "kind": "shortest_path",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 7.98,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      },
+      {
+        "kind": "allocate",
+        "verified": true,
+        "cost": 4,
+        "elapsed_ms": 6.87,
+        "failures": 0,
+        "repairs": 0,
+        "ledger_valid": true
+      }
+    ]
+  },
+  "limitations": "Synthetic generated inputs across four domains; actual registered subprocess execution for aggregation. No external LLM or distributed benchmark. Declared costs are manually assigned, not CPU/API consumption. Timing is local wall-clock and includes verification, SQLite, and execution, but not input generation."
+}

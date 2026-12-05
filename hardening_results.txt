@@ -1,0 +1,19 @@
+test_aggregate_integer_range (test_hardening.Integrity.test_aggregate_integer_range) ... ok
+test_attempt_cost_tampering (test_hardening.Integrity.test_attempt_cost_tampering) ... ok
+test_attempt_state_tampering (test_hardening.Integrity.test_attempt_state_tampering) ... ok
+test_concurrent_controller_rejected (test_hardening.Integrity.test_concurrent_controller_rejected) ... ok
+test_output_tampering_visible (test_hardening.Integrity.test_output_tampering_visible) ... ok
+test_routing_metadata_tampering (test_hardening.Integrity.test_routing_metadata_tampering) ... ok
+test_truncated_ledger (test_hardening.Integrity.test_truncated_ledger) ... ok
+test_duplicate_json_members (test_hardening.Transport.test_duplicate_json_members) ... ok
+test_duplicate_model_proposal_rejected (test_hardening.Transport.test_duplicate_model_proposal_rejected) ... ok
+test_model_proxy_disabled_and_size_bounded (test_hardening.Transport.test_model_proxy_disabled_and_size_bounded) ... ok
+test_nonfinite_json (test_hardening.Transport.test_nonfinite_json) ... ok
+test_redirect_blocked (test_hardening.Transport.test_redirect_blocked) ... ok
+test_tls_stalled_handshake_does_not_block_other_clients (test_hardening.Transport.test_tls_stalled_handshake_does_not_block_other_clients) ... ok
+test_worker_bad_framing_and_json (test_hardening.Transport.test_worker_bad_framing_and_json) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.113s
+
+OK

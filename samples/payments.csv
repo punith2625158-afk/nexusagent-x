@@ -1,0 +1,5 @@
+id,invoice_id,cents
+P1,I1,500
+P2,I2,300
+P3,I4,250
+P4,MISSING,100

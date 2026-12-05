@@ -1,0 +1,159 @@
+{
+  "result": {
+    "status": "verified",
+    "cost": 8,
+    "outputs": {
+      "dedup": [
+        {
+          "cents": 12500,
+          "id": "INV-1",
+          "vendor": "Acme"
+        },
+        {
+          "cents": 9900,
+          "id": "INV-2",
+          "vendor": "Beta"
+        }
+      ],
+      "load": [
+        {
+          "cents": 12500,
+          "id": "INV-1",
+          "vendor": "Acme"
+        },
+        {
+          "cents": 9900,
+          "id": "INV-2",
+          "vendor": "Beta"
+        },
+        {
+          "cents": 12500,
+          "id": "INV-1",
+          "vendor": "Acme"
+        }
+      ],
+      "report": {
+        "total_cents": 22400,
+        "vendor_totals": {
+          "Acme": 12500,
+          "Beta": 9900
+        }
+      },
+      "total": 22400,
+      "vendors": {
+        "Acme": 12500,
+        "Beta": 9900
+      }
+    },
+    "completed": 5,
+    "total": 5
+  },
+  "audit": [
+    {
+      "event": "run_created",
+      "manifest": "edf538eb66f2cf8063999fea54d57859aeb2e84adaf6f9bdecade3e51749eb33"
+    },
+    {
+      "attempt": 1,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "contextual",
+      "probability": 0.5,
+      "strategy": "load",
+      "task": "load"
+    },
+    {
+      "attempt": 1,
+      "elapsed_ms": 0.068,
+      "event": "verified",
+      "output_hash": "016fb004e9451a76722ebdf57d007e866455f498accf5e9e70b3acf6b5a50bc9",
+      "strategy": "load",
+      "task": "load"
+    },
+    {
+      "attempt": 2,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "contextual",
+      "probability": 0.5,
+      "strategy": "pass_through",
+      "task": "dedup"
+    },
+    {
+      "attempt": 2,
+      "elapsed_ms": 0.052,
+      "event": "rejected",
+      "strategy": "pass_through",
+      "task": "dedup"
+    },
+    {
+      "attempt": 3,
+      "cost": 3,
+      "event": "reserved",
+      "policy": "contextual",
+      "probability": 0.5,
+      "strategy": "deduplicate",
+      "task": "dedup"
+    },
+    {
+      "attempt": 3,
+      "elapsed_ms": 0.034,
+      "event": "verified",
+      "output_hash": "72b2309b74518e87ee6c23f6ce4551d4ac4d3d51245b5dbe9b5f72c2f5380ad6",
+      "strategy": "deduplicate",
+      "task": "dedup"
+    },
+    {
+      "attempt": 4,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "contextual",
+      "probability": 0.5,
+      "strategy": "sum",
+      "task": "total"
+    },
+    {
+      "attempt": 5,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "contextual",
+      "probability": 0.5,
+      "strategy": "aggregate",
+      "task": "vendors"
+    },
+    {
+      "attempt": 4,
+      "elapsed_ms": 0.064,
+      "event": "verified",
+      "output_hash": "481922bc82550bf541bbe9381d43ac7a22a5cadc365eddd882a8628cb4f280eb",
+      "strategy": "sum",
+      "task": "total"
+    },
+    {
+      "attempt": 5,
+      "elapsed_ms": 0.363,
+      "event": "verified",
+      "output_hash": "a30336b09d477b71467b6ce26364955b8748069bc32249edc3e632ee9cc69ae1",
+      "strategy": "aggregate",
+      "task": "vendors"
+    },
+    {
+      "attempt": 6,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "contextual",
+      "probability": 0.5,
+      "strategy": "report",
+      "task": "report"
+    },
+    {
+      "attempt": 6,
+      "elapsed_ms": 0.028,
+      "event": "verified",
+      "output_hash": "a55f51d684d7de033ac06d8936019392894b00bb2d7b1542293d220458d9c6bc",
+      "strategy": "report",
+      "task": "report"
+    }
+  ],
+  "ledger_valid": true
+}

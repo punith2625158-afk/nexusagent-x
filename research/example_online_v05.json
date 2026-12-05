@@ -1,0 +1,403 @@
+{
+  "policy": "discounted_bandit",
+  "plan": {
+    "chunk": 16,
+    "split": 2
+  },
+  "outcome": {
+    "status": "verified",
+    "result": 950,
+    "cost": 717,
+    "attempts": 43,
+    "failures": 18,
+    "repairs": 18,
+    "events": [
+      {
+        "event": "rejected",
+        "lo": 0,
+        "hi": 16,
+        "reason": "capacity",
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 0,
+        "hi": 8,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 0,
+        "hi": 4,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 4,
+        "hi": 8,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 0,
+        "hi": 8,
+        "depth": 1
+      },
+      {
+        "event": "rejected",
+        "lo": 8,
+        "hi": 16,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 8,
+        "hi": 12,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 12,
+        "hi": 16,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 8,
+        "hi": 16,
+        "depth": 1
+      },
+      {
+        "event": "merged",
+        "lo": 0,
+        "hi": 16,
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 16,
+        "hi": 32,
+        "reason": "capacity",
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 16,
+        "hi": 24,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 16,
+        "hi": 20,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 20,
+        "hi": 24,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 16,
+        "hi": 24,
+        "depth": 1
+      },
+      {
+        "event": "rejected",
+        "lo": 24,
+        "hi": 32,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 24,
+        "hi": 28,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 28,
+        "hi": 32,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 24,
+        "hi": 32,
+        "depth": 1
+      },
+      {
+        "event": "merged",
+        "lo": 16,
+        "hi": 32,
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 32,
+        "hi": 48,
+        "reason": "capacity",
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 32,
+        "hi": 40,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 32,
+        "hi": 36,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 36,
+        "hi": 40,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 32,
+        "hi": 40,
+        "depth": 1
+      },
+      {
+        "event": "rejected",
+        "lo": 40,
+        "hi": 48,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 40,
+        "hi": 44,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 44,
+        "hi": 48,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 40,
+        "hi": 48,
+        "depth": 1
+      },
+      {
+        "event": "merged",
+        "lo": 32,
+        "hi": 48,
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 48,
+        "hi": 64,
+        "reason": "capacity",
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 48,
+        "hi": 56,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 48,
+        "hi": 52,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 52,
+        "hi": 56,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 48,
+        "hi": 56,
+        "depth": 1
+      },
+      {
+        "event": "rejected",
+        "lo": 56,
+        "hi": 64,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 56,
+        "hi": 60,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 60,
+        "hi": 64,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 56,
+        "hi": 64,
+        "depth": 1
+      },
+      {
+        "event": "merged",
+        "lo": 48,
+        "hi": 64,
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 64,
+        "hi": 80,
+        "reason": "capacity",
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 64,
+        "hi": 72,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 64,
+        "hi": 68,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 68,
+        "hi": 72,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 64,
+        "hi": 72,
+        "depth": 1
+      },
+      {
+        "event": "rejected",
+        "lo": 72,
+        "hi": 80,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 72,
+        "hi": 76,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 76,
+        "hi": 80,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 72,
+        "hi": 80,
+        "depth": 1
+      },
+      {
+        "event": "merged",
+        "lo": 64,
+        "hi": 80,
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 80,
+        "hi": 96,
+        "reason": "capacity",
+        "depth": 0
+      },
+      {
+        "event": "rejected",
+        "lo": 80,
+        "hi": 88,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 80,
+        "hi": 84,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 84,
+        "hi": 88,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 80,
+        "hi": 88,
+        "depth": 1
+      },
+      {
+        "event": "rejected",
+        "lo": 88,
+        "hi": 96,
+        "reason": "capacity",
+        "depth": 1
+      },
+      {
+        "event": "verified",
+        "lo": 88,
+        "hi": 92,
+        "depth": 2
+      },
+      {
+        "event": "verified",
+        "lo": 92,
+        "hi": 96,
+        "depth": 2
+      },
+      {
+        "event": "merged",
+        "lo": 88,
+        "hi": 96,
+        "depth": 1
+      },
+      {
+        "event": "merged",
+        "lo": 80,
+        "hi": 96,
+        "depth": 0
+      },
+      {
+        "event": "verified",
+        "lo": 96,
+        "hi": 100,
+        "depth": 0
+      }
+    ]
+  },
+  "observations": 1,
+  "alarms": []
+}

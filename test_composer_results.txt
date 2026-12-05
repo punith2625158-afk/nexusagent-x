@@ -1,0 +1,31 @@
+test_approval_budget_change (test_composer.CompositionTests.test_approval_budget_change) ... ok
+test_approval_data_change (test_composer.CompositionTests.test_approval_data_change) ... ok
+test_approval_plan_change (test_composer.CompositionTests.test_approval_plan_change) ... ok
+test_bad_json (test_composer.CompositionTests.test_bad_json) ... ok
+test_budget_fail_closed (test_composer.CompositionTests.test_budget_fail_closed) ... ok
+test_case_collision (test_composer.CompositionTests.test_case_collision) ... ok
+test_count (test_composer.CompositionTests.test_count) ... ok
+test_cycle (test_composer.CompositionTests.test_cycle) ... ok
+test_disagreement_rejects (test_composer.CompositionTests.test_disagreement_rejects) ... ok
+test_duplicate_join_key_rejected (test_composer.CompositionTests.test_duplicate_join_key_rejected) ... ok
+test_empty (test_composer.CompositionTests.test_empty) ... ok
+test_example (test_composer.CompositionTests.test_example) ... ok
+test_invalid_cell (test_composer.CompositionTests.test_invalid_cell) ... ok
+test_invalid_tool (test_composer.CompositionTests.test_invalid_tool) ... ok
+test_invalid_type (test_composer.CompositionTests.test_invalid_type) ... ok
+test_literal_injection_stays_data (test_composer.CompositionTests.test_literal_injection_stays_data) ... ok
+test_malicious_model (test_composer.CompositionTests.test_malicious_model) ... ok
+test_model_only_gets_schema (test_composer.CompositionTests.test_model_only_gets_schema) ... ok
+test_order_independent (test_composer.CompositionTests.test_order_independent) ... ok
+test_pause_resume (test_composer.CompositionTests.test_pause_resume) ... ok
+test_project (test_composer.CompositionTests.test_project) ... ok
+test_randomized_sums (test_composer.CompositionTests.test_randomized_sums) ... ok
+test_sql_identifier_injection (test_composer.CompositionTests.test_sql_identifier_injection) ... ok
+test_stable_sort (test_composer.CompositionTests.test_stable_sort) ... ok
+test_unknown_dependency (test_composer.CompositionTests.test_unknown_dependency) ... ok
+test_unused_node (test_composer.CompositionTests.test_unused_node) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.105s
+
+OK

@@ -1,0 +1,52 @@
+{
+  "sales": {
+    "schema": {
+      "region": "text",
+      "product": "text",
+      "units": "integer",
+      "cents": "integer"
+    },
+    "rows": [
+      {
+        "region": "South",
+        "product": "A",
+        "units": 3,
+        "cents": 600
+      },
+      {
+        "region": "North",
+        "product": "B",
+        "units": 1,
+        "cents": 200
+      },
+      {
+        "region": "South",
+        "product": "B",
+        "units": 4,
+        "cents": 800
+      },
+      {
+        "region": "North",
+        "product": "A",
+        "units": 2,
+        "cents": 400
+      }
+    ]
+  },
+  "products": {
+    "schema": {
+      "product": "text",
+      "category": "text"
+    },
+    "rows": [
+      {
+        "product": "A",
+        "category": "Hardware"
+      },
+      {
+        "product": "B",
+        "category": "Software"
+      }
+    ]
+  }
+}

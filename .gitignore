@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+.venv/
+.env
+
+local_online_state.json
+experimental.json
+# Local user data and secrets
+*.pem
+*.key
+*.crt
+*.p12
+*.csv
+!samples/invoices.csv
+!samples/payments.csv
+
+# Private local data and evaluation runs
+research/live_planner.json
+composer.db*
+
+*.controller-lock*

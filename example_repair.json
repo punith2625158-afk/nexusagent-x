@@ -1,0 +1,193 @@
+{
+  "result": {
+    "status": "verified",
+    "cost": 8,
+    "outputs": {
+      "aggregate": 780,
+      "chunk_0": 120,
+      "chunk_1": 376,
+      "chunk_2": 284,
+      "load": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "report": {
+        "total": 780
+      }
+    },
+    "completed": 6,
+    "total": 6
+  },
+  "audit": [
+    {
+      "event": "run_created",
+      "manifest": "05b9bf6c874d7ad616da171040da9520aee00433442beba5f017e654e9ab98a0"
+    },
+    {
+      "attempt": 1,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "fixed",
+      "probability": 0.5,
+      "strategy": "load",
+      "task": "load"
+    },
+    {
+      "attempt": 1,
+      "elapsed_ms": 0.054,
+      "event": "verified",
+      "output_hash": "e38a3b55be6489a183094f48ed53f33baa5726dbe94d231ecb650626d3279b6f",
+      "strategy": "load",
+      "task": "load"
+    },
+    {
+      "attempt": 2,
+      "cost": 2,
+      "event": "reserved",
+      "policy": "fixed",
+      "probability": 0.5,
+      "strategy": "primary",
+      "task": "aggregate"
+    },
+    {
+      "attempt": 2,
+      "elapsed_ms": 784.942,
+      "event": "error",
+      "strategy": "primary",
+      "task": "aggregate"
+    },
+    {
+      "event": "graph_repair",
+      "inserted": [
+        "chunk_0",
+        "chunk_1",
+        "chunk_2"
+      ],
+      "task": "aggregate"
+    },
+    {
+      "attempt": 3,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "fixed",
+      "probability": 0.5,
+      "strategy": "bounded",
+      "task": "chunk_0"
+    },
+    {
+      "attempt": 4,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "fixed",
+      "probability": 0.5,
+      "strategy": "bounded",
+      "task": "chunk_1"
+    },
+    {
+      "attempt": 5,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "fixed",
+      "probability": 0.5,
+      "strategy": "bounded",
+      "task": "chunk_2"
+    },
+    {
+      "attempt": 3,
+      "elapsed_ms": 909.108,
+      "event": "verified",
+      "output_hash": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477",
+      "strategy": "bounded",
+      "task": "chunk_0"
+    },
+    {
+      "attempt": 4,
+      "elapsed_ms": 1321.435,
+      "event": "verified",
+      "output_hash": "12e2c8df501501b2bb531e941a737ffa7a2a491e849c5c5841e3b6132291bc35",
+      "strategy": "bounded",
+      "task": "chunk_1"
+    },
+    {
+      "attempt": 5,
+      "elapsed_ms": 954.571,
+      "event": "verified",
+      "output_hash": "1e68ed4e3d58a51096a7feea3947f40debf1fd9246ec977eb62ab93c81823ad9",
+      "strategy": "bounded",
+      "task": "chunk_2"
+    },
+    {
+      "attempt": 6,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "fixed",
+      "probability": 0.5,
+      "strategy": "merge",
+      "task": "aggregate"
+    },
+    {
+      "attempt": 6,
+      "elapsed_ms": 0.066,
+      "event": "verified",
+      "output_hash": "0e78437805639c14d6413de94c031fd1babdb561b7728d31ae06bfc5ff1766d4",
+      "strategy": "merge",
+      "task": "aggregate"
+    },
+    {
+      "attempt": 7,
+      "cost": 1,
+      "event": "reserved",
+      "policy": "fixed",
+      "probability": 0.5,
+      "strategy": "report",
+      "task": "report"
+    },
+    {
+      "attempt": 7,
+      "elapsed_ms": 0.086,
+      "event": "verified",
+      "output_hash": "2b58912951c76007d51ffc8e81b03f5fc7f462bdc14cb554b85b2fe52a6258fd",
+      "strategy": "report",
+      "task": "report"
+    }
+  ],
+  "ledger_valid": true
+}

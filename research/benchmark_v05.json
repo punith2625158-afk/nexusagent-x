@@ -1,0 +1,2092 @@
+{
+  "calibration": {
+    "evaluations": 4860,
+    "cost_units": 2067434
+  },
+  "calibration_seed": 505,
+  "stream_seeds": [
+    701,
+    702,
+    703,
+    704,
+    705
+  ],
+  "per_policy": {
+    "global": {
+      "all": {
+        "cases": 4500,
+        "verified": 4500,
+        "cost_units": 1864665,
+        "failed_attempts": 22220
+      },
+      "normal": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 500673,
+        "failed_attempts": 2697
+      },
+      "degraded": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 851302,
+        "failed_attempts": 16287
+      },
+      "restored": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 512690,
+        "failed_attempts": 3236
+      }
+    },
+    "frozen": {
+      "all": {
+        "cases": 4500,
+        "verified": 4500,
+        "cost_units": 1855311,
+        "failed_attempts": 28609
+      },
+      "normal": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 416464,
+        "failed_attempts": 2888
+      },
+      "degraded": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 1004252,
+        "failed_attempts": 22215
+      },
+      "restored": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 434595,
+        "failed_attempts": 3506
+      }
+    },
+    "small_chunk": {
+      "all": {
+        "cases": 4500,
+        "verified": 4500,
+        "cost_units": 2099050,
+        "failed_attempts": 7217
+      },
+      "normal": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 648233,
+        "failed_attempts": 145
+      },
+      "degraded": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 806960,
+        "failed_attempts": 6921
+      },
+      "restored": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 643857,
+        "failed_attempts": 151
+      }
+    },
+    "discounted_bandit": {
+      "all": {
+        "cases": 4500,
+        "verified": 4500,
+        "cost_units": 1631064,
+        "failed_attempts": 12291
+      },
+      "normal": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 429368,
+        "failed_attempts": 1239
+      },
+      "degraded": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 759310,
+        "failed_attempts": 10812
+      },
+      "restored": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 442386,
+        "failed_attempts": 240
+      }
+    },
+    "drift_bandit": {
+      "all": {
+        "cases": 4500,
+        "verified": 4500,
+        "cost_units": 1750656,
+        "failed_attempts": 15146
+      },
+      "normal": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 436523,
+        "failed_attempts": 1161
+      },
+      "degraded": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 854388,
+        "failed_attempts": 12537
+      },
+      "restored": {
+        "cases": 1500,
+        "verified": 1500,
+        "cost_units": 459745,
+        "failed_attempts": 1448
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 701,
+      "results": {
+        "global": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 358513,
+          "failed_attempts": 4104
+        },
+        "frozen": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 355524,
+          "failed_attempts": 5323
+        },
+        "small_chunk": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 405074,
+          "failed_attempts": 1201
+        },
+        "discounted_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 310758,
+          "failed_attempts": 2009
+        },
+        "drift_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 336496,
+          "failed_attempts": 2825
+        }
+      },
+      "alarms": [
+        {
+          "step": 58,
+          "context": "edge",
+          "residual": 5.1298,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 306,
+          "context": "standard",
+          "residual": 4.0565,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 308,
+          "context": "large",
+          "residual": 3.199,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 312,
+          "context": "edge",
+          "residual": 5.5178,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 315,
+          "context": "standard",
+          "residual": 5.2398,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 324,
+          "context": "edge",
+          "residual": 8.3706,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 332,
+          "context": "standard",
+          "residual": 5.2937,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 335,
+          "context": "large",
+          "residual": 4.208,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 338,
+          "context": "edge",
+          "residual": 3.3965,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 348,
+          "context": "standard",
+          "residual": 4.116,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 353,
+          "context": "edge",
+          "residual": 5.7951,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 364,
+          "context": "standard",
+          "residual": 5.3273,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 366,
+          "context": "large",
+          "residual": 4.0714,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 368,
+          "context": "edge",
+          "residual": 14.5775,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 377,
+          "context": "edge",
+          "residual": 8.3071,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 380,
+          "context": "standard",
+          "residual": 5.5024,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 389,
+          "context": "edge",
+          "residual": 4.1559,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 397,
+          "context": "standard",
+          "residual": 4.0697,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 398,
+          "context": "edge",
+          "residual": 8.3659,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 404,
+          "context": "edge",
+          "residual": 4.4221,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 413,
+          "context": "large",
+          "residual": 3.6366,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 417,
+          "context": "standard",
+          "residual": 5.1597,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 421,
+          "context": "edge",
+          "residual": 8.4053,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 424,
+          "context": "large",
+          "residual": 3.164,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 435,
+          "context": "edge",
+          "residual": 4.38,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 437,
+          "context": "standard",
+          "residual": 4.0838,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 444,
+          "context": "standard",
+          "residual": 5.2057,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 445,
+          "context": "large",
+          "residual": 3.9332,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 458,
+          "context": "large",
+          "residual": 4.9849,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 460,
+          "context": "edge",
+          "residual": 7.4504,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 466,
+          "context": "edge",
+          "residual": 8.4531,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 471,
+          "context": "standard",
+          "residual": 5.5384,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 475,
+          "context": "edge",
+          "residual": 11.9303,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 485,
+          "context": "large",
+          "residual": 4.3078,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 490,
+          "context": "edge",
+          "residual": 7.9247,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 491,
+          "context": "standard",
+          "residual": 5.1576,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 502,
+          "context": "edge",
+          "residual": 7.9738,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 505,
+          "context": "standard",
+          "residual": 5.5441,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 512,
+          "context": "edge",
+          "residual": 12.0762,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 513,
+          "context": "large",
+          "residual": 4.4541,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 516,
+          "context": "standard",
+          "residual": 4.1403,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 529,
+          "context": "standard",
+          "residual": 5.0476,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 530,
+          "context": "edge",
+          "residual": 7.7799,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 537,
+          "context": "edge",
+          "residual": 8.3706,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 553,
+          "context": "edge",
+          "residual": 4.5792,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 562,
+          "context": "standard",
+          "residual": 4.6824,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 565,
+          "context": "edge",
+          "residual": 7.0265,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 573,
+          "context": "standard",
+          "residual": 4.882,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 580,
+          "context": "edge",
+          "residual": 6.7106,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 586,
+          "context": "standard",
+          "residual": 4.5532,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 592,
+          "context": "edge",
+          "residual": 8.2954,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 600,
+          "context": "standard",
+          "residual": 4.8219,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 613,
+          "context": "edge",
+          "residual": 7.2289,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 642,
+          "context": "edge",
+          "residual": 3.2154,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 657,
+          "context": "edge",
+          "residual": 3.2148,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 808,
+          "context": "edge",
+          "residual": 3.4323,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 899,
+          "context": "edge",
+          "residual": 4.8194,
+          "reason": "cost_shift"
+        }
+      ]
+    },
+    {
+      "seed": 702,
+      "results": {
+        "global": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 381723,
+          "failed_attempts": 4702
+        },
+        "frozen": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 381309,
+          "failed_attempts": 6030
+        },
+        "small_chunk": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 419657,
+          "failed_attempts": 1354
+        },
+        "discounted_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 321826,
+          "failed_attempts": 2256
+        },
+        "drift_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 350940,
+          "failed_attempts": 3103
+        }
+      },
+      "alarms": [
+        {
+          "step": 7,
+          "context": "edge",
+          "residual": 4.1281,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 15,
+          "context": "edge",
+          "residual": 4.5256,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 46,
+          "context": "edge",
+          "residual": 3.156,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 54,
+          "context": "edge",
+          "residual": 4.4453,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 65,
+          "context": "edge",
+          "residual": 3.2113,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 194,
+          "context": "edge",
+          "residual": 4.6639,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 215,
+          "context": "edge",
+          "residual": 3.14,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 286,
+          "context": "edge",
+          "residual": 3.236,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 302,
+          "context": "edge",
+          "residual": 6.7319,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 305,
+          "context": "standard",
+          "residual": 4.1943,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 319,
+          "context": "standard",
+          "residual": 4.773,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 321,
+          "context": "edge",
+          "residual": 8.3767,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 325,
+          "context": "standard",
+          "residual": 5.2712,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 339,
+          "context": "standard",
+          "residual": 5.3798,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 342,
+          "context": "large",
+          "residual": 3.7225,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 348,
+          "context": "edge",
+          "residual": 4.4933,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 352,
+          "context": "standard",
+          "residual": 5.1671,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 359,
+          "context": "edge",
+          "residual": 7.964,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 360,
+          "context": "large",
+          "residual": 3.1723,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 371,
+          "context": "edge",
+          "residual": 14.5339,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 381,
+          "context": "large",
+          "residual": 3.3306,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 385,
+          "context": "edge",
+          "residual": 8.3899,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 390,
+          "context": "large",
+          "residual": 3.0234,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 391,
+          "context": "standard",
+          "residual": 3.1981,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 396,
+          "context": "edge",
+          "residual": 4.3261,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 399,
+          "context": "standard",
+          "residual": 3.7618,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 414,
+          "context": "edge",
+          "residual": 8.2519,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 415,
+          "context": "large",
+          "residual": 3.7444,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 417,
+          "context": "standard",
+          "residual": 4.9657,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 424,
+          "context": "edge",
+          "residual": 4.8078,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 434,
+          "context": "standard",
+          "residual": 4.885,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 439,
+          "context": "edge",
+          "residual": 7.9809,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 443,
+          "context": "large",
+          "residual": 3.1819,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 448,
+          "context": "standard",
+          "residual": 5.1752,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 458,
+          "context": "edge",
+          "residual": 4.4453,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 464,
+          "context": "large",
+          "residual": 3.8084,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 465,
+          "context": "standard",
+          "residual": 4.0077,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 471,
+          "context": "edge",
+          "residual": 7.911,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 481,
+          "context": "standard",
+          "residual": 4.8271,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 487,
+          "context": "edge",
+          "residual": 6.934,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 491,
+          "context": "edge",
+          "residual": 8.4665,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 497,
+          "context": "large",
+          "residual": 3.2408,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 502,
+          "context": "edge",
+          "residual": 11.9828,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 503,
+          "context": "standard",
+          "residual": 4.168,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 522,
+          "context": "standard",
+          "residual": 5.1348,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 523,
+          "context": "large",
+          "residual": 4.4983,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 524,
+          "context": "edge",
+          "residual": 7.9914,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 531,
+          "context": "standard",
+          "residual": 4.1222,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 541,
+          "context": "edge",
+          "residual": 6.6548,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 549,
+          "context": "edge",
+          "residual": 8.1059,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 556,
+          "context": "standard",
+          "residual": 4.6782,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 560,
+          "context": "edge",
+          "residual": 6.8812,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 573,
+          "context": "edge",
+          "residual": 7.3925,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 574,
+          "context": "standard",
+          "residual": 4.1914,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 581,
+          "context": "edge",
+          "residual": 6.7114,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 583,
+          "context": "standard",
+          "residual": 5.2095,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 585,
+          "context": "large",
+          "residual": 5.0139,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 594,
+          "context": "edge",
+          "residual": 8.3706,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 608,
+          "context": "edge",
+          "residual": 4.3167,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 648,
+          "context": "edge",
+          "residual": 3.2331,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 676,
+          "context": "edge",
+          "residual": 3.6059,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 686,
+          "context": "edge",
+          "residual": 3.1818,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 801,
+          "context": "edge",
+          "residual": 3.1375,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 825,
+          "context": "edge",
+          "residual": 7.8572,
+          "reason": "cost_shift"
+        }
+      ]
+    },
+    {
+      "seed": 703,
+      "results": {
+        "global": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 371976,
+          "failed_attempts": 4343
+        },
+        "frozen": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 370694,
+          "failed_attempts": 5639
+        },
+        "small_chunk": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 427797,
+          "failed_attempts": 1627
+        },
+        "discounted_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 328917,
+          "failed_attempts": 2796
+        },
+        "drift_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 358603,
+          "failed_attempts": 3180
+        }
+      },
+      "alarms": [
+        {
+          "step": 19,
+          "context": "edge",
+          "residual": 4.2201,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 216,
+          "context": "edge",
+          "residual": 7.2549,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 302,
+          "context": "edge",
+          "residual": 12.097,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 305,
+          "context": "standard",
+          "residual": 4.9545,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 314,
+          "context": "edge",
+          "residual": 8.2592,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 327,
+          "context": "large",
+          "residual": 3.1169,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 329,
+          "context": "edge",
+          "residual": 4.4805,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 335,
+          "context": "standard",
+          "residual": 4.4238,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 337,
+          "context": "edge",
+          "residual": 8.3645,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 345,
+          "context": "edge",
+          "residual": 4.4294,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 351,
+          "context": "large",
+          "residual": 4.7618,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 352,
+          "context": "standard",
+          "residual": 5.8057,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 359,
+          "context": "edge",
+          "residual": 8.4368,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 368,
+          "context": "large",
+          "residual": 3.2477,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 373,
+          "context": "standard",
+          "residual": 4.2462,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 375,
+          "context": "edge",
+          "residual": 4.2904,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 377,
+          "context": "large",
+          "residual": 3.5916,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 383,
+          "context": "edge",
+          "residual": 6.9335,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 389,
+          "context": "edge",
+          "residual": 8.9976,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 396,
+          "context": "standard",
+          "residual": 4.6862,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 401,
+          "context": "edge",
+          "residual": 4.3984,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 414,
+          "context": "large",
+          "residual": 3.6987,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 416,
+          "context": "standard",
+          "residual": 3.2044,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 418,
+          "context": "edge",
+          "residual": 8.2937,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 424,
+          "context": "edge",
+          "residual": 4.4505,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 439,
+          "context": "edge",
+          "residual": 7.445,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 441,
+          "context": "large",
+          "residual": 4.0748,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 450,
+          "context": "edge",
+          "residual": 7.0289,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 451,
+          "context": "standard",
+          "residual": 4.3813,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 460,
+          "context": "standard",
+          "residual": 4.4564,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 462,
+          "context": "large",
+          "residual": 4.6978,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 469,
+          "context": "edge",
+          "residual": 7.2612,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 484,
+          "context": "edge",
+          "residual": 6.664,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 485,
+          "context": "standard",
+          "residual": 4.4898,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 491,
+          "context": "large",
+          "residual": 4.0915,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 492,
+          "context": "standard",
+          "residual": 3.9996,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 498,
+          "context": "edge",
+          "residual": 8.2174,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 511,
+          "context": "edge",
+          "residual": 4.4436,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 513,
+          "context": "large",
+          "residual": 4.402,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 514,
+          "context": "standard",
+          "residual": 5.2223,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 527,
+          "context": "edge",
+          "residual": 7.9567,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 528,
+          "context": "standard",
+          "residual": 4.0628,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 537,
+          "context": "edge",
+          "residual": 4.4925,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 540,
+          "context": "standard",
+          "residual": 4.7366,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 541,
+          "context": "large",
+          "residual": 3.1166,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 553,
+          "context": "standard",
+          "residual": 5.2931,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 554,
+          "context": "edge",
+          "residual": 8.0096,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 563,
+          "context": "edge",
+          "residual": 8.2666,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 564,
+          "context": "large",
+          "residual": 3.674,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 572,
+          "context": "standard",
+          "residual": 5.4759,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 581,
+          "context": "standard",
+          "residual": 4.1458,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 587,
+          "context": "edge",
+          "residual": 11.9748,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 593,
+          "context": "large",
+          "residual": 3.2823,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 594,
+          "context": "standard",
+          "residual": 4.9231,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 597,
+          "context": "edge",
+          "residual": 8.4166,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 622,
+          "context": "edge",
+          "residual": 3.6865,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 640,
+          "context": "standard",
+          "residual": 3.8292,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 890,
+          "context": "edge",
+          "residual": 4.0236,
+          "reason": "cost_shift"
+        }
+      ]
+    },
+    {
+      "seed": 704,
+      "results": {
+        "global": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 377512,
+          "failed_attempts": 4625
+        },
+        "frozen": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 375483,
+          "failed_attempts": 5880
+        },
+        "small_chunk": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 421291,
+          "failed_attempts": 1513
+        },
+        "discounted_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 337048,
+          "failed_attempts": 2707
+        },
+        "drift_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 348746,
+          "failed_attempts": 2825
+        }
+      },
+      "alarms": [
+        {
+          "step": 30,
+          "context": "edge",
+          "residual": 3.645,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 94,
+          "context": "edge",
+          "residual": 4.6641,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 304,
+          "context": "standard",
+          "residual": 4.225,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 310,
+          "context": "large",
+          "residual": 3.2206,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 315,
+          "context": "edge",
+          "residual": 4.4345,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 322,
+          "context": "standard",
+          "residual": 4.5694,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 326,
+          "context": "standard",
+          "residual": 5.1252,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 329,
+          "context": "edge",
+          "residual": 8.2771,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 336,
+          "context": "standard",
+          "residual": 5.3294,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 341,
+          "context": "large",
+          "residual": 3.2823,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 343,
+          "context": "standard",
+          "residual": 4.1067,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 350,
+          "context": "standard",
+          "residual": 5.1111,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 357,
+          "context": "edge",
+          "residual": 4.2941,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 360,
+          "context": "large",
+          "residual": 3.0476,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 363,
+          "context": "edge",
+          "residual": 8.3625,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 366,
+          "context": "standard",
+          "residual": 4.1379,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 375,
+          "context": "edge",
+          "residual": 11.72,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 380,
+          "context": "standard",
+          "residual": 4.5417,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 390,
+          "context": "edge",
+          "residual": 7.327,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 392,
+          "context": "large",
+          "residual": 3.3246,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 404,
+          "context": "standard",
+          "residual": 5.249,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 405,
+          "context": "edge",
+          "residual": 8.3706,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 411,
+          "context": "large",
+          "residual": 3.7975,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 412,
+          "context": "edge",
+          "residual": 4.547,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 426,
+          "context": "edge",
+          "residual": 8.1502,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 435,
+          "context": "standard",
+          "residual": 5.4288,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 440,
+          "context": "edge",
+          "residual": 6.694,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 441,
+          "context": "large",
+          "residual": 3.0904,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 447,
+          "context": "edge",
+          "residual": 8.4591,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 455,
+          "context": "edge",
+          "residual": 4.0163,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 463,
+          "context": "large",
+          "residual": 4.7861,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 467,
+          "context": "edge",
+          "residual": 8.3004,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 468,
+          "context": "standard",
+          "residual": 3.426,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 480,
+          "context": "edge",
+          "residual": 4.4909,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 492,
+          "context": "standard",
+          "residual": 4.999,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 494,
+          "context": "large",
+          "residual": 3.4869,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 498,
+          "context": "edge",
+          "residual": 7.9111,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 504,
+          "context": "edge",
+          "residual": 8.2309,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 510,
+          "context": "edge",
+          "residual": 4.3378,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 513,
+          "context": "standard",
+          "residual": 4.3326,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 527,
+          "context": "large",
+          "residual": 3.1796,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 528,
+          "context": "edge",
+          "residual": 7.5096,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 529,
+          "context": "standard",
+          "residual": 5.0809,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 538,
+          "context": "standard",
+          "residual": 4.1326,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 547,
+          "context": "standard",
+          "residual": 5.5591,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 550,
+          "context": "large",
+          "residual": 5.2613,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 551,
+          "context": "edge",
+          "residual": 14.5528,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 564,
+          "context": "edge",
+          "residual": 6.6299,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 566,
+          "context": "standard",
+          "residual": 4.0033,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 569,
+          "context": "large",
+          "residual": 3.1435,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 573,
+          "context": "edge",
+          "residual": 8.2755,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 580,
+          "context": "standard",
+          "residual": 4.7685,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 583,
+          "context": "edge",
+          "residual": 11.9928,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 593,
+          "context": "large",
+          "residual": 3.0421,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 595,
+          "context": "edge",
+          "residual": 8.2954,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 896,
+          "context": "edge",
+          "residual": 6.9939,
+          "reason": "cost_shift"
+        }
+      ]
+    },
+    {
+      "seed": 705,
+      "results": {
+        "global": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 374941,
+          "failed_attempts": 4446
+        },
+        "frozen": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 372301,
+          "failed_attempts": 5737
+        },
+        "small_chunk": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 425231,
+          "failed_attempts": 1522
+        },
+        "discounted_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 332515,
+          "failed_attempts": 2523
+        },
+        "drift_bandit": {
+          "cases": 900,
+          "verified": 900,
+          "cost_units": 355871,
+          "failed_attempts": 3213
+        }
+      },
+      "alarms": [
+        {
+          "step": 63,
+          "context": "edge",
+          "residual": 5.5497,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 83,
+          "context": "edge",
+          "residual": 6.1046,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 305,
+          "context": "standard",
+          "residual": 5.2003,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 308,
+          "context": "edge",
+          "residual": 5.9533,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 320,
+          "context": "standard",
+          "residual": 5.4728,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 322,
+          "context": "edge",
+          "residual": 6.7059,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 323,
+          "context": "large",
+          "residual": 3.5733,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 335,
+          "context": "standard",
+          "residual": 3.9898,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 346,
+          "context": "large",
+          "residual": 3.755,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 355,
+          "context": "edge",
+          "residual": 7.217,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 361,
+          "context": "standard",
+          "residual": 5.4252,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 363,
+          "context": "edge",
+          "residual": 6.5665,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 371,
+          "context": "edge",
+          "residual": 7.2816,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 377,
+          "context": "edge",
+          "residual": 14.3372,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 381,
+          "context": "large",
+          "residual": 3.9746,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 388,
+          "context": "standard",
+          "residual": 3.6671,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 389,
+          "context": "edge",
+          "residual": 8.3976,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 398,
+          "context": "edge",
+          "residual": 4.3984,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 407,
+          "context": "large",
+          "residual": 3.7501,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 408,
+          "context": "standard",
+          "residual": 4.7644,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 418,
+          "context": "standard",
+          "residual": 4.1553,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 422,
+          "context": "edge",
+          "residual": 7.3487,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 426,
+          "context": "standard",
+          "residual": 5.1009,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 434,
+          "context": "edge",
+          "residual": 8.3652,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 436,
+          "context": "standard",
+          "residual": 3.1784,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 441,
+          "context": "standard",
+          "residual": 5.0923,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 443,
+          "context": "large",
+          "residual": 3.1516,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 450,
+          "context": "edge",
+          "residual": 4.6137,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 465,
+          "context": "edge",
+          "residual": 6.7678,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 468,
+          "context": "large",
+          "residual": 3.5129,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 478,
+          "context": "standard",
+          "residual": 5.4445,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 483,
+          "context": "large",
+          "residual": 4.4233,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 485,
+          "context": "edge",
+          "residual": 6.503,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 496,
+          "context": "edge",
+          "residual": 8.3696,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 501,
+          "context": "standard",
+          "residual": 4.7025,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 506,
+          "context": "edge",
+          "residual": 4.8377,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 514,
+          "context": "standard",
+          "residual": 3.9445,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 516,
+          "context": "large",
+          "residual": 3.8017,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 519,
+          "context": "edge",
+          "residual": 8.2251,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 529,
+          "context": "large",
+          "residual": 4.7708,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 531,
+          "context": "standard",
+          "residual": 5.0626,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 535,
+          "context": "edge",
+          "residual": 7.0112,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 545,
+          "context": "standard",
+          "residual": 4.1991,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 547,
+          "context": "edge",
+          "residual": 8.3576,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 559,
+          "context": "large",
+          "residual": 4.3115,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 561,
+          "context": "standard",
+          "residual": 4.4327,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 565,
+          "context": "edge",
+          "residual": 11.9152,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 578,
+          "context": "standard",
+          "residual": 4.401,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 582,
+          "context": "edge",
+          "residual": 6.5976,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 583,
+          "context": "large",
+          "residual": 4.2017,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 594,
+          "context": "edge",
+          "residual": 8.4346,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 600,
+          "context": "standard",
+          "residual": 3.8488,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 616,
+          "context": "edge",
+          "residual": 5.1972,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 639,
+          "context": "edge",
+          "residual": 3.3337,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 657,
+          "context": "edge",
+          "residual": 3.1714,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 718,
+          "context": "standard",
+          "residual": 3.3648,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 728,
+          "context": "edge",
+          "residual": 4.9755,
+          "reason": "cost_shift"
+        },
+        {
+          "step": 736,
+          "context": "edge",
+          "residual": 6.7313,
+          "reason": "cost_shift"
+        }
+      ]
+    }
+  ],
+  "limitations": "Synthetic integer aggregation; verification overhead excluded by underlying simulator; calibration counted separately. Drift thresholds are heuristic, not a statistical guarantee."
+}
