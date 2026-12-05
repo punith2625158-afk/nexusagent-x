@@ -2,7 +2,7 @@ name: AI and framework evaluation
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/evaluation.yml', 'composer.py', 'eval_planner.py']
+    paths: ['.github/workflows/evaluation.yml', 'composer.py', 'eval_planner.py', 'eval_generalization.py']
   workflow_dispatch:
 permissions:
   contents: read
@@ -74,6 +74,8 @@ jobs:
           curl -fsS http://127.0.0.1:11434/api/tags > evidence/model-digest.json
           python eval_planner.py --model "$MODEL" --output evidence/live-planner.json
           python -c "import json; r=json.load(open('evidence/live-planner.json')); assert r['cases']==5; print('Exact-answer score:',r['correct'],'/',r['cases'])"
+          python eval_generalization.py --model "$MODEL" --output evidence/generalization.json
+          python -c "import json; r=json.load(open('evidence/generalization.json')); assert r['cases']==12; print('New-fixture score:',r['correct'],'/',r['supported_cases']); print('Unsupported rejected:',r['unsupported_rejected'],'/',r['unsupported_cases']); print(r['outcomes'])"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

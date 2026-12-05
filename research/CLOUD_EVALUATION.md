@@ -27,3 +27,9 @@ The follow-up changes the planner's parameter schemas and instructions and uses 
 [Run 47540642220](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540642220), Qwen2.5 3B with explicit parameter schemas: **3/5 correct**, two structural rejections (table inputs and projection), no incorrect verified answers on these five tasks. This is a joint model and prompt/schema change, not a controlled model comparison. All six regression jobs in [run 47540622431](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540622431) passed.
 
 The subsequent repair implementation allows at most one additional proposal using an allowlisted structural error category, never executes invalid plans, and retains human approval. Three new mocked regression cases cover successful repair, retry bounds, and network failure behavior. Its live accuracy and regression results are pending; see the latest workflow. Retrying structural errors cannot establish semantic correctness.
+
+## Third development run and new-fixture protocol
+
+[Run 47540857538](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540857538) returned **4/5 correct** with Qwen2.5 3B and bounded structural repair. One grouping proposal was rejected. All four correct proposals succeeded on the first attempt, so improvement cannot be causally attributed to repair. [Run 47540857513](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540857513) passed all six environments with 135 tests.
+
+A separate frozen suite, `eval_generalization.py`, now evaluates ten previously unused synthetic read-only objectives and two unsupported objectives, measuring exact answers, incorrect verified answers, rejection and errors separately. Reference plans and expected answers are not sent to the model. The planner is unchanged for this evaluation; results are pending. This is new-fixture testing, not an external independent or statistically representative benchmark.
