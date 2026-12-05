@@ -16,6 +16,8 @@
 
 NexusAgent is 2.17x slower than LangGraph on this workload. NexusAgent includes in-memory engine and audit setup, while the baseline graph is compiled once. The comparison is end-to-end for these adapters, not a matched comparison of equivalent persistence or recovery features. No model inference is included. Raw per-case timings and dependency versions are available in the workflow's framework-evidence artifact (30-day retention). No statistical or general superiority claim is warranted.
 
-## Live planning
+## Live planning: initial baseline
 
-The same workflow separately runs the real Ollama service with qwen2.5:1.5b and five known-answer fictional tasks. Results are not inferred from successful framework testing. The live job was still running when this report was created. The workflow logs and live-planner-evidence artifact are the authoritative source for results. No paid inference API is used.
+[GitHub Actions run 47540345314](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47540345314), live-planner job 145736980623, Qwen2.5 1.5B via Ollama. Five known-answer fictional tasks yielded **1/5 exact correct answers**: three structurally invalid proposals rejected, one verified execution with incorrect semantic output, and one correct output. Successful workflow execution does not imply accurate planning.
+
+The follow-up changes the planner's parameter schemas and instructions and uses Qwen2.5 3B. It retests the same development fixtures, so it is not independent held-out evidence or an isolated causal comparison. See the latest evaluation workflow for the subsequent results. No paid inference API is used.
