@@ -1,14 +1,35 @@
-# NexusAgent X v2.1 | Cloud test release
+# NexusAgent X
 
-[Cloud setup and testing](CLOUD_TESTING.md) | [Public browser demo](https://nexusagent-x-demo.vercel.app) | [Security patches](RELEASE_V21.md)
+**Verification-first autonomous workflow engine** · Python, SQLite, DAG execution, independent result verification, and optional local AI planning.
 
-The cloud-compatible release includes two additional forwarding regression tests (132 total passed locally). Actual GitHub Actions and Codespaces execution remain to be verified. Keep the workbench private.
+[![Tests](https://github.com/punith2625158-afk/nexusagent-x/actions/workflows/ci.yml/badge.svg)](https://github.com/punith2625158-afk/nexusagent-x/actions/workflows/ci.yml)
 
-# NexusAgent X v2.1 | Cloud test release
+[Cloud setup](CLOUD_TESTING.md) · [Browser demo (sample data)](https://nexusagent-x-demo.vercel.app) · [Security hardening](RELEASE_V21.md) · [Workflow composition](RELEASE_V20.md)
 
-[Cloud setup and testing](CLOUD_TESTING.md) | [Public browser demo](https://nexusagent-x-demo.vercel.app) | [Security patches](RELEASE_V21.md)
+## Quick start
 
-The cloud-compatible release includes two additional forwarding regression tests (132 total passed locally). Actual GitHub Actions and Codespaces execution remain to be verified. Keep the workbench private.
+```bash
+python -m unittest -v
+python nexus.py serve
+```
+
+Open `http://127.0.0.1:8765/studio`. In GitHub Codespaces, use `python cloud_serve.py` and keep the forwarded port private.
+
+## What is implemented
+
+- Persistent DAG scheduling, bounded cost routing, failure recovery, and hash-linked audit records.
+- Registered and composable data operations, independent Python/SQL verification, and human review of proposed workflows.
+- Optional Ollama planning, authenticated worker processes, and a private browser workbench.
+
+## Evidence and limits
+
+The [release import](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47539296396) passed file integrity checks, regression tests, and CLI smoke tests. The [cross-platform CI matrix](https://github.com/punith2625158-afk/nexusagent-x/actions/workflows/ci.yml) tests Linux and Windows on Python 3.10, 3.12 and 3.14, requiring at least 132 discovered tests. See the current run rather than assuming all platforms pass.
+
+`source-manifest.json` records the original imported cloud release, not the hashes of subsequent development commits. Historical benchmark and test artifacts are retained as evidence for their respective releases.
+
+This is a research and portfolio prototype, not a production-grade multi-tenant service. The public demo is browser-only. Live-model accuracy, independent security auditing and real multi-machine deployment remain to be validated.
+
+## Historical release notes
 
 # v2.1 hardening update
 
