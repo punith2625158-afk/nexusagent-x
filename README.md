@@ -45,6 +45,7 @@ Optional local AI: install Ollama, start its loopback service and pull `qwen2.5:
 | Live planner development tasks | 4/5 correct |
 | New synthetic supported tasks | 8/10 correct |
 | Unsupported tasks | 1/2 rejected |
+| [Bandit static scan](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47541947646) | 0 high, 13 medium, 39 low automated findings (untriaged) |
 
 Full methodology, historical results and limitations: [Cloud evaluation report](research/CLOUD_EVALUATION.md). The model and prompt changed between early development runs, so the improvement from 1/5 to 4/5 is not a controlled ablation. The 10 new tasks are not an external benchmark. Timing comparisons are not feature-equivalent.
 
@@ -60,6 +61,10 @@ Full methodology, historical results and limitations: [Cloud evaluation report](
 | webapp.py / studio.html | Private local workbench |
 | eval_planner.py / eval_generalization.py | Reproducible AI accuracy evaluations |
 | benchmark_cash.py | Matched synthetic framework benchmark |
+
+## Release status
+
+**Portfolio release finalized December 5, 2026.** All six regression jobs and both evaluation jobs completed. The latest source and benchmark results are recorded in [release notes](RELEASE_PORTFOLIO.md). The security scan is report-only, not a security certification.
 
 ## Boundaries
 
