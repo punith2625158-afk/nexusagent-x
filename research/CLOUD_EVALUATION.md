@@ -47,3 +47,7 @@ A separate frozen suite, `eval_generalization.py`, now evaluates ten previously 
 | Unsupported objective accepted (not executed) | 1/2 |
 
 The wrongly verified objective was filtered grouping. The accepted unsupported objective requested a median. This demonstrates why operation-level verification does not establish intent correctness. The portfolio release preserves mandatory human review and makes no production autonomy claim. The repeat framework benchmark verified 60/60 per adapter: direct 1.200 ms, LangGraph 1.9375 ms and NexusAgent 4.4105 ms median. These are synthetic tests on hosted hardware; timings vary and feature parity is not established.
+
+## Automated static security scan
+
+[Bandit 1.8.6 run 47541947646](https://github.com/punith2625158-afk/nexusagent-x/actions/runs/47541947646) scanned tracked Python source including tests (2,463 lines of code). Report: 0 high-severity, 13 medium-severity and 39 low-severity findings; no scanner errors. The JSON report is retained as a workflow artifact for 30 days. Findings are automated flags, not confirmed vulnerabilities; medium/low findings have not been individually triaged. The scan uses report-only exit behavior and is not an independent penetration test or a production-security certification. Continue using the private local workbench with fictional data and human approval.
