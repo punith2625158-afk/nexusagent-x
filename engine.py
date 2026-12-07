@@ -215,6 +215,10 @@ class Engine:
         if row and not self.verify_ledger(run): raise ValueError('Audit ledger invalid')
         spent=self.db.execute('SELECT COALESCE(SUM(cost),0) FROM attempts WHERE run=?',(run,)).fetchone()[0]
         if budget<spent: raise ValueError('Budget below reserved spend')
+        # Validate approval tokens before any persistent mutation or tool execution.
+        approvals = tuple(approvals)
+        if any(type(a) is not tuple or len(a) != 2 or any(type(v) is not str or not v for v in a) for a in approvals):
+            raise ValueError('Invalid approval token')
         with self.db:
             if not row:
                 self.db.execute('INSERT INTO runs VALUES(?,?)',(run,manifest)); self._log(run,{'event':'run_created','manifest':manifest})
