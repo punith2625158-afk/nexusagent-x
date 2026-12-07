@@ -8,6 +8,16 @@ from cluster import make_server, WorkerPool
 TOKEN='test-token-not-for-deployment-1234567890'
 def task(fn=lambda _:1): return Task('x',(),(Strategy('s',1,fn),),lambda x,c:x==1)
 class Integrity(unittest.TestCase):
+    def test_invalid_approval_has_no_persistent_effect(self):
+        with Engine() as e:
+            with self.assertRaisesRegex(ValueError, 'Invalid approval token'):
+                e.execute([task()], 'r', approvals=[['x', 's']])
+            self.assertEqual(e.db.execute('SELECT COUNT(*) FROM runs').fetchone()[0], 0)
+            self.assertEqual(e.db.execute('SELECT COUNT(*) FROM ledger').fetchone()[0], 0)
+    def test_approval_generator_preserved(self):
+        t = Task('x', (), (Strategy('s', 1, lambda _: 1, requires_approval=True),), lambda x,c: x==1)
+        with Engine() as e:
+            self.assertEqual(e.execute([t], 'r', approvals=iter([('x','s')]))['status'], 'verified')
     def test_attempt_cost_tampering(self):
         with Engine() as e:
             e.execute([task()],'r'); e.db.execute('UPDATE attempts SET cost=0')
